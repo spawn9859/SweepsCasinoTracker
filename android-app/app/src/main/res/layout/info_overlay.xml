@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <ImageButton
+        android:id="@+id/btn_info"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:layout_gravity="top|end"
+        android:layout_marginTop="16dp"
+        android:layout_marginEnd="16dp"
+        android:background="?android:attr/selectableItemBackgroundBorderless"
+        android:contentDescription="App Features Info"
+        android:src="@drawable/ic_info"
+        android:tint="#FFFFFF" />
+
+    <ImageButton
+        android:id="@+id/btn_reset"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:layout_gravity="top|end"
+        android:layout_marginTop="16dp"
+        android:layout_marginEnd="72dp"
+        android:background="?android:attr/selectableItemBackgroundBorderless"
+        android:contentDescription="Reset Mode"
+        android:src="@drawable/ic_reset"
+        android:tint="#FFFFFF" />
+
+</FrameLayout>

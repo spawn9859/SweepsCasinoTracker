@@ -1,0 +1,46 @@
+# General
+.DS_Store
+Thumbs.db
+*.log
+
+# IDEs
+.idea/
+.vscode/
+*.iml
+
+# Node.js
+node_modules/
+dist/
+build/
+coverage/
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Android
+*.class
+*.apk
+*.ap_
+*.aab
+*.dex
+
+# Android - Studio
+.gradle/
+local.properties
+.cxx/
+*.jks
+*.keystore
+
+# Android - Build
+/build/
+/app/build/
+/native-android-app/build/
+/native-android-app/app/build/
+/native-android-app/.gradle/
+code-coverage/
+!/native-android-app/app/libs/*.jar
+
+# Capacitor
+/native-android-app/capacitor.config.json.timestamp

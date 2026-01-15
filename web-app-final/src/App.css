@@ -1,0 +1,214 @@
+.app-container {
+  min-height: 100vh;
+  padding: 0;
+  /* Remove default padding for edge-to-edge on mobile */
+  background: radial-gradient(circle at top center, rgba(168, 85, 247, 0.1), transparent 40%);
+}
+
+.content-width {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 1rem;
+  /* Add padding here for content breathing room */
+  padding-bottom: 80px;
+  /* Safe area for bottom scrolling */
+}
+
+/* Sticky Header */
+.app-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 0;
+  padding-top: max(1rem, env(safe-area-inset-top));
+  /* Safe area for specific devices */
+  margin-top: 0;
+  /* Clear margin */
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: rgba(9, 9, 11, 0.95);
+  /* Slightly more opaque for status bar overlap */
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  margin: 0 -1rem 1rem -1rem;
+  /* Negative margin to span full width */
+  padding-left: 1rem;
+  padding-right: 1rem;
+  border-bottom: 1px solid var(--glass-border);
+}
+
+.header-branding {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.logo-icon {
+  background: rgba(251, 191, 36, 0.1);
+  padding: 0.6rem;
+  border-radius: 10px;
+  border: 1px solid rgba(251, 191, 36, 0.2);
+}
+
+.app-header h1 {
+  font-size: 1.25rem;
+  /* Slightly smaller for mobile safety */
+  margin: 0;
+  background: linear-gradient(to right, #fff, #a1a1aa);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.subtitle {
+  margin: 0;
+  font-size: 0.75rem;
+  color: var(--text-secondary);
+  display: none;
+  /* Hide subtitle on small mobile to save space, or keep custom */
+}
+
+@media (min-width: 400px) {
+  .subtitle {
+    display: block;
+  }
+}
+
+.primary-action {
+  background: var(--neon-purple) !important;
+  border-color: var(--neon-purple) !important;
+  color: #fff !important;
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.5rem 0.8rem;
+  /* Larger touch target area visual */
+  min-height: 40px;
+  /* Touch target */
+  border-radius: 10px;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.toolbar {
+  margin-bottom: 1.5rem;
+  position: sticky;
+  top: 73px;
+  /* Height of header approx */
+  z-index: 40;
+  /* Below header */
+  background: rgba(9, 9, 11, 0.9);
+  /* Opaque background to hide scroll content */
+  backdrop-filter: blur(12px);
+  padding: 0.5rem 0;
+  margin: 0 -1rem 1.5rem -1rem;
+  /* Full span */
+  padding-left: 1rem;
+  padding-right: 1rem;
+  border-bottom: 1px solid var(--glass-border);
+}
+
+.casino-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  padding-bottom: 4rem;
+}
+
+.loading-screen {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-secondary);
+  font-size: 1.25rem;
+}
+
+/* Dashboard & Advanced Churning Styles */
+
+.dashboard-sticky {
+  background: rgba(9, 9, 11, 0.95);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  padding: 1rem;
+  margin: 0 -1rem 1rem -1rem;
+  /* Full width */
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  border-bottom: 1px solid var(--glass-border);
+  position: sticky;
+  top: 73px;
+  /* Below header */
+  z-index: 45;
+}
+
+/* Adjust toolbar sticky position to be below dashboard if needed, 
+   or we can let them stack naturally if we adjust top.
+   Actually, let's make the dashboard part of the sticky stack.
+*/
+
+.stat-item {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  padding: 0.75rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.stat-label {
+  font-size: 0.75rem;
+  color: var(--text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 0.25rem;
+}
+
+.stat-value {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #fff;
+  font-family: 'Outfit', sans-serif;
+}
+
+.stat-value.highlight {
+  color: #fbbf24;
+  text-shadow: 0 0 15px rgba(251, 191, 36, 0.3);
+}
+
+/* Adjust Toolbar to accommodate Toggle */
+.toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  /* Override previous sticky top if we want dashboard to push it or sit below */
+  top: 155px;
+  /* header + dashboard height approx */
+}
+
+.speed-run-toggle {
+  cursor: pointer;
+  margin-left: 1rem;
+}
+
+.toggle-pill {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+  transition: all 0.3s ease;
+}
+
+.toggle-pill.active {
+  background: rgba(244, 63, 94, 0.2);
+  /* Rose/Red tint */
+  border-color: #f43f5e;
+  color: #f43f5e;
+  box-shadow: 0 0 15px rgba(244, 63, 94, 0.2);
+}

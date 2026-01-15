@@ -1,0 +1,390 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/background_gradient"
+    android:fitsSystemWindows="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="@dimen/spacing_md">
+
+        <!-- Header -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:paddingTop="@dimen/status_bar_padding"
+            android:layout_marginBottom="@dimen/spacing_lg">
+
+            <ImageButton
+                android:id="@+id/btn_back"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:src="@drawable/ic_close"
+                android:background="@drawable/button_icon"
+                android:contentDescription="Back"
+                app:tint="@color/text_primary" />
+
+            <TextView
+                style="@style/TextStyle.Title"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/spacing_md"
+                android:text="Settings" />
+        </LinearLayout>
+
+        <!-- Theme Section -->
+        <TextView
+            style="@style/TextStyle.Caption"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="APPEARANCE"
+            android:textColor="@color/accent_cyan"
+            android:textStyle="bold"
+            android:layout_marginBottom="@dimen/spacing_sm" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/glass_card_background"
+            android:padding="@dimen/card_padding"
+            android:layout_marginBottom="@dimen/spacing_md">
+
+            <!-- Theme Mode -->
+            <TextView
+                style="@style/TextStyle.Body"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Theme"
+                android:textStyle="bold" />
+
+            <RadioGroup
+                android:id="@+id/theme_mode_group"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/spacing_sm">
+
+                <RadioButton
+                    android:id="@+id/theme_system"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="System Default"
+                    android:textColor="@color/text_primary"
+                    android:buttonTint="@color/accent_cyan" />
+
+                <RadioButton
+                    android:id="@+id/theme_light"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Light"
+                    android:textColor="@color/text_primary"
+                    android:buttonTint="@color/accent_cyan" />
+
+                <RadioButton
+                    android:id="@+id/theme_dark"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Dark"
+                    android:textColor="@color/text_primary"
+                    android:buttonTint="@color/accent_cyan" />
+
+                <RadioButton
+                    android:id="@+id/theme_dynamic"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Dynamic (Material You)"
+                    android:textColor="@color/text_primary"
+                    android:buttonTint="@color/accent_cyan" />
+            </RadioGroup>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="@color/card_border"
+                android:layout_marginVertical="@dimen/spacing_md" />
+
+            <!-- Accent Color -->
+            <TextView
+                style="@style/TextStyle.Body"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Accent Color"
+                android:textStyle="bold" />
+
+            <RadioGroup
+                android:id="@+id/accent_color_group"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/spacing_sm">
+
+                <RadioButton
+                    android:id="@+id/accent_cyan"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Cyan"
+                    android:textColor="@color/text_primary"
+                    android:buttonTint="@color/accent_cyan" />
+
+                <RadioButton
+                    android:id="@+id/accent_purple"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Purple"
+                    android:textColor="@color/text_primary"
+                    android:buttonTint="@color/accent_purple" />
+
+                <RadioButton
+                    android:id="@+id/accent_green"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Green"
+                    android:textColor="@color/text_primary"
+                    android:buttonTint="@color/accent_green" />
+
+                <RadioButton
+                    android:id="@+id/accent_gold"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Gold"
+                    android:textColor="@color/text_primary"
+                    android:buttonTint="@color/accent_gold" />
+
+                <RadioButton
+                    android:id="@+id/accent_dynamic"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Dynamic (from wallpaper)"
+                    android:textColor="@color/text_primary"
+                    android:buttonTint="@color/accent_cyan" />
+            </RadioGroup>
+
+            <!-- Divider -->
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="@color/card_border"
+                android:layout_marginVertical="@dimen/spacing_md" />
+
+            <!-- Restart App Button -->
+            <Button
+                android:id="@+id/btn_restart"
+                style="@style/Button.Ready"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="🔄 Restart App to Apply Theme" />
+        </LinearLayout>
+
+        <!-- Notifications Section -->
+        <TextView
+            style="@style/TextStyle.Caption"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="NOTIFICATIONS"
+            android:textColor="@color/accent_cyan"
+            android:textStyle="bold"
+            android:layout_marginBottom="@dimen/spacing_sm" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/glass_card_background"
+            android:padding="@dimen/card_padding"
+            android:layout_marginBottom="@dimen/spacing_md">
+
+            <!-- Enable Notifications -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical">
+
+                <TextView
+                    style="@style/TextStyle.Body"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Enable Notifications" />
+
+                <com.google.android.material.switchmaterial.SwitchMaterial
+                    android:id="@+id/switch_notifications"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    app:thumbTint="@color/accent_cyan"
+                    app:trackTint="@color/card_border" />
+            </LinearLayout>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="@color/card_border"
+                android:layout_marginVertical="@dimen/spacing_sm" />
+
+            <!-- Vibration -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical">
+
+                <TextView
+                    style="@style/TextStyle.Body"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Vibration" />
+
+                <com.google.android.material.switchmaterial.SwitchMaterial
+                    android:id="@+id/switch_vibrate"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    app:thumbTint="@color/accent_cyan"
+                    app:trackTint="@color/card_border" />
+            </LinearLayout>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="@color/card_border"
+                android:layout_marginVertical="@dimen/spacing_sm" />
+
+            <!-- LED -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical">
+
+                <TextView
+                    style="@style/TextStyle.Body"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="LED Indicator" />
+
+                <com.google.android.material.switchmaterial.SwitchMaterial
+                    android:id="@+id/switch_led"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    app:thumbTint="@color/accent_cyan"
+                    app:trackTint="@color/card_border" />
+            </LinearLayout>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="@color/card_border"
+                android:layout_marginVertical="@dimen/spacing_sm" />
+
+            <!-- Quiet Hours -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical">
+
+                <TextView
+                    style="@style/TextStyle.Body"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Quiet Hours" />
+
+                <com.google.android.material.switchmaterial.SwitchMaterial
+                    android:id="@+id/switch_quiet_hours"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    app:thumbTint="@color/accent_cyan"
+                    app:trackTint="@color/card_border" />
+            </LinearLayout>
+
+            <!-- Quiet Hours Time Range -->
+            <LinearLayout
+                android:id="@+id/quiet_hours_container"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:layout_marginTop="@dimen/spacing_sm"
+                android:visibility="gone"
+                tools:visibility="visible">
+
+                <Button
+                    android:id="@+id/btn_quiet_start"
+                    style="@style/Button.Glass"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="23:00"
+                    android:layout_marginEnd="@dimen/spacing_sm" />
+
+                <TextView
+                    style="@style/TextStyle.Body"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="to" />
+
+                <Button
+                    android:id="@+id/btn_quiet_end"
+                    style="@style/Button.Glass"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="07:00"
+                    android:layout_marginStart="@dimen/spacing_sm" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- Data Section -->
+        <TextView
+            style="@style/TextStyle.Caption"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="DATA"
+            android:textColor="@color/accent_cyan"
+            android:textStyle="bold"
+            android:layout_marginBottom="@dimen/spacing_sm" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/glass_card_background"
+            android:padding="@dimen/card_padding"
+            android:layout_marginBottom="@dimen/spacing_lg">
+
+            <Button
+                android:id="@+id/btn_export"
+                style="@style/Button.Glass"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Export Data"
+                android:layout_marginBottom="@dimen/spacing_sm" />
+
+            <Button
+                android:id="@+id/btn_import"
+                style="@style/Button.Glass"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Import Data" />
+        </LinearLayout>
+
+        <!-- App Info -->
+        <TextView
+            style="@style/TextStyle.Small"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:text="Casino Tracker v1.0"
+            android:textColor="@color/text_muted" />
+
+    </LinearLayout>
+</ScrollView>

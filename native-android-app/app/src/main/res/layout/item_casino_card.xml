@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="@drawable/glass_card_background"
+    android:padding="@dimen/card_padding"
+    android:layout_marginBottom="@dimen/card_margin"
+    android:elevation="@dimen/card_elevation">
+
+    <!-- Header Row -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="top">
+
+        <!-- Left Column: Name + Bonus -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical">
+                
+                <TextView
+                    android:id="@+id/casino_name"
+                    style="@style/TextStyle.Heading"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:ellipsize="end"
+                    android:maxLines="1"
+                    tools:text="CrownCoins" />
+                
+                <TextView
+                    android:id="@+id/tier_badge"
+                    style="@style/TierBadge.Gold"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="@dimen/spacing_sm"
+                    tools:text="A" />
+            </LinearLayout>
+
+            <!-- Bonus Pill (Now nicer) -->
+            <TextView
+                android:id="@+id/bonus_text"
+                style="@style/TextStyle.Small"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/spacing_xs"
+                android:background="@drawable/bonus_pill"
+                android:paddingHorizontal="10dp"
+                android:paddingVertical="4dp"
+                android:textColor="#FFFFFF"
+                android:textStyle="bold"
+                tools:text="$2.00" />
+        </LinearLayout>
+
+        <!-- Right Column: Actions -->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <ImageButton
+                android:id="@+id/btn_edit"
+                android:layout_width="32dp"
+                android:layout_height="32dp"
+                android:src="@drawable/ic_edit"
+                android:background="@drawable/button_icon"
+                android:contentDescription="@string/cd_edit_casino"
+                android:layout_marginEnd="4dp"
+                app:tint="@color/text_secondary" />
+
+            <ImageButton
+                android:id="@+id/btn_delete"
+                android:layout_width="32dp"
+                android:layout_height="32dp"
+                android:src="@drawable/ic_delete"
+                android:background="@drawable/button_icon"
+                android:contentDescription="@string/cd_delete_casino"
+                app:tint="@color/button_delete" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- Collection Path (Subtle) -->
+    <TextView
+        android:id="@+id/collection_path"
+        style="@style/TextStyle.Caption"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/spacing_sm"
+        android:background="#22FFFFFF"
+        android:padding="8dp"
+        android:textColor="#D1D5DB"
+        tools:text="Path: Daily Bonus -> Bottom"
+        android:visibility="gone"
+        tools:visibility="visible" />
+
+    <!-- Divider -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="@color/card_border"
+        android:layout_marginVertical="@dimen/spacing_md" />
+
+    <!-- Footer: Timers + URL -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical">
+        
+        <!-- URL Button -->
+        <ImageButton
+            android:id="@+id/btn_visit"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:background="@drawable/button_visit"
+            android:src="@drawable/ic_external_link"
+            android:padding="10dp"
+            app:tint="#FFFFFF"
+            android:contentDescription="@string/cd_visit_casino" />
+
+        <!-- Timers Container -->
+        <LinearLayout
+            android:id="@+id/timers_container"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginStart="@dimen/spacing_md"
+            android:orientation="vertical" />
+
+    </LinearLayout>
+
+</LinearLayout>

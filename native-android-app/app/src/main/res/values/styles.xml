@@ -1,0 +1,200 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ======================================================================================= -->
+    <!-- BASE THEMES (Private) -->
+    <!-- ======================================================================================= -->
+
+    <!-- Base Dark Theme -->
+    <style name="Base.Theme.CasinoTracker.Dark" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimaryDark">@color/background_dark</item>
+        <item name="android:windowBackground">@color/background_dark</item>
+        <item name="android:statusBarColor">@color/background_dark</item>
+        <item name="android:navigationBarColor">@color/background_dark</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+
+    <!-- Base Light Theme -->
+    <style name="Base.Theme.CasinoTracker.Light" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimaryDark">#F5F5F5</item>
+        <item name="android:windowBackground">#FAFAFA</item>
+        <item name="android:statusBarColor">#F5F5F5</item>
+        <item name="android:navigationBarColor">#FAFAFA</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+
+    <!-- Splash Screen Theme -->
+    <style name="Theme.CasinoTracker.SplashScreen" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/background_dark</item>
+        <item name="windowSplashScreenAnimatedIcon">@mipmap/ic_launcher</item>
+        <item name="postSplashScreenTheme">@style/Theme.CasinoTracker</item>
+    </style>
+
+    <!-- ======================================================================================= -->
+    <!-- PUBLIC THEMES (Used by App) -->
+    <!-- ======================================================================================= -->
+
+    <!-- Default Theme (Dark Cyan) -->
+    <style name="Theme.CasinoTracker" parent="Base.Theme.CasinoTracker.Dark">
+        <item name="colorPrimary">@color/accent_cyan</item>
+        <item name="colorAccent">@color/accent_purple</item>
+    </style>
+
+    <!-- DARK VARIANTS -->
+    <style name="Theme.CasinoTracker.Dark.Cyan" parent="Base.Theme.CasinoTracker.Dark">
+        <item name="colorPrimary">@color/accent_cyan</item>
+        <item name="colorAccent">@color/accent_purple</item>
+    </style>
+
+    <style name="Theme.CasinoTracker.Dark.Purple" parent="Base.Theme.CasinoTracker.Dark">
+        <item name="colorPrimary">@color/accent_purple</item>
+        <item name="colorAccent">@color/accent_cyan</item>
+    </style>
+
+    <style name="Theme.CasinoTracker.Dark.Green" parent="Base.Theme.CasinoTracker.Dark">
+        <item name="colorPrimary">@color/accent_green</item>
+        <item name="colorAccent">@color/accent_cyan</item>
+    </style>
+
+    <style name="Theme.CasinoTracker.Dark.Gold" parent="Base.Theme.CasinoTracker.Dark">
+        <item name="colorPrimary">@color/accent_gold</item>
+        <item name="colorAccent">@color/accent_cyan</item>
+    </style>
+
+    <!-- LIGHT VARIANTS -->
+    <style name="Theme.CasinoTracker.Light.Cyan" parent="Base.Theme.CasinoTracker.Light">
+        <item name="colorPrimary">@color/accent_cyan</item>
+        <item name="colorAccent">@color/accent_purple</item>
+    </style>
+
+    <style name="Theme.CasinoTracker.Light.Purple" parent="Base.Theme.CasinoTracker.Light">
+        <item name="colorPrimary">@color/accent_purple</item>
+        <item name="colorAccent">@color/accent_cyan</item>
+    </style>
+
+    <style name="Theme.CasinoTracker.Light.Green" parent="Base.Theme.CasinoTracker.Light">
+        <item name="colorPrimary">@color/accent_green</item>
+        <item name="colorAccent">@color/accent_cyan</item>
+    </style>
+
+    <style name="Theme.CasinoTracker.Light.Gold" parent="Base.Theme.CasinoTracker.Light">
+        <item name="colorPrimary">@color/accent_gold</item>
+        <item name="colorAccent">@color/accent_cyan</item>
+    </style>
+
+    <!-- Glass Card Style -->
+    <style name="GlassCard" parent="android:Widget">
+        <item name="android:background">@drawable/glass_card_background</item>
+        <item name="android:padding">@dimen/card_padding</item>
+    </style>
+
+    <!-- Button Styles -->
+    <style name="Button.Glass" parent="Widget.Material3.Button">
+        <item name="android:background">@drawable/button_glass</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:minHeight">@dimen/button_height</item>
+        <item name="android:paddingStart">@dimen/button_padding_horizontal</item>
+        <item name="android:paddingEnd">@dimen/button_padding_horizontal</item>
+        <item name="android:paddingTop">@dimen/button_padding_vertical</item>
+        <item name="android:paddingBottom">@dimen/button_padding_vertical</item>
+        <item name="android:includeFontPadding">false</item>
+        <item name="android:gravity">center</item>
+    </style>
+
+    <style name="Button.Ready" parent="Button.Glass">
+        <item name="android:background">@drawable/button_ready</item>
+        <item name="android:textColor">#FFFFFF</item> <!-- Ensure white text on green -->
+    </style>
+
+    <style name="Button.Reset" parent="Button.Glass">
+        <item name="android:background">@drawable/button_reset</item>
+    </style>
+
+    <style name="Button.Visit" parent="Button.Glass">
+        <item name="android:background">@drawable/button_visit</item>
+        <item name="android:textColor">#FFFFFF</item>
+    </style>
+
+    <style name="Button.Icon" parent="Widget.Material3.Button.IconButton">
+        <item name="android:background">@drawable/button_icon</item>
+        <item name="android:tint">@color/text_secondary</item>
+    </style>
+
+    <!-- Text Styles - Added includeFontPadding=false to fix cutoff -->
+    <style name="TextStyle" parent="android:Widget.TextView">
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:includeFontPadding">false</item> 
+    </style>
+
+    <style name="TextStyle.Title" parent="TextStyle">
+        <item name="android:textSize">@dimen/text_size_title</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:letterSpacing">-0.02</item>
+    </style>
+
+    <style name="TextStyle.Heading" parent="TextStyle">
+        <item name="android:textSize">@dimen/text_size_heading</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:letterSpacing">-0.01</item>
+    </style>
+
+    <style name="TextStyle.Body" parent="TextStyle">
+        <item name="android:textSize">@dimen/text_size_body</item>
+        <item name="android:lineHeight">24sp</item>
+    </style>
+
+    <style name="TextStyle.Caption" parent="TextStyle">
+        <item name="android:textColor">@color/text_secondary</item>
+        <item name="android:textSize">@dimen/text_size_caption</item>
+    </style>
+
+    <style name="TextStyle.Small" parent="TextStyle">
+        <item name="android:textColor">@color/text_muted</item>
+        <item name="android:textSize">@dimen/text_size_small</item>
+    </style>
+
+    <!-- Tier Badge Styles -->
+    <style name="TierBadge" parent="android:Widget.TextView">
+        <item name="android:paddingStart">@dimen/badge_padding_horizontal</item>
+        <item name="android:paddingEnd">@dimen/badge_padding_horizontal</item>
+        <item name="android:paddingTop">@dimen/badge_padding_vertical</item>
+        <item name="android:paddingBottom">@dimen/badge_padding_vertical</item>
+        <item name="android:textSize">@dimen/text_size_small</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:includeFontPadding">false</item>
+    </style>
+
+    <style name="TierBadge.Gold" parent="TierBadge">
+        <item name="android:background">@drawable/tier_badge_gold</item>
+        <item name="android:textColor">@color/tier_gold_dark</item>
+    </style>
+
+    <style name="TierBadge.Silver" parent="TierBadge">
+        <item name="android:background">@drawable/tier_badge_silver</item>
+        <item name="android:textColor">@color/tier_silver_dark</item>
+    </style>
+
+    <style name="TierBadge.New" parent="TierBadge">
+        <item name="android:background">@drawable/tier_badge_new</item>
+        <item name="android:textColor">@color/tier_new_dark</item>
+    </style>
+
+    <style name="TierBadge.Standard" parent="TierBadge">
+        <item name="android:background">@drawable/tier_badge_standard</item>
+        <item name="android:textColor">#E4E4E7</item> <!-- Zinc 200 -->
+    </style>
+
+    <!-- FAB Style -->
+    <style name="FAB.Primary" parent="Widget.Material3.FloatingActionButton.Primary">
+        <item name="backgroundTint">@color/accent_cyan</item>
+        <item name="tint">@color/background_dark</item>
+    </style>
+
+    <!-- Chip Style for Sort/Filter -->
+    <style name="Chip.Filter" parent="Widget.Material3.Chip.Filter">
+        <item name="chipBackgroundColor">@color/card_bg</item>
+        <item name="chipStrokeColor">@color/card_border</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="checkedIconTint">@color/accent_cyan</item>
+    </style>
+</resources>

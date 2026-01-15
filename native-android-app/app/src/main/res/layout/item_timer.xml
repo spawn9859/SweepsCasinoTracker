@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:gravity="center_vertical"
+    android:layout_marginTop="8dp">
+
+    <!-- Timer Info -->
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/timer_name"
+            style="@style/TextStyle.Body"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textStyle="bold"
+            tools:text="Daily Bonus" />
+
+        <TextView
+            android:id="@+id/timer_frequency"
+            style="@style/TextStyle.Small"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="#71717a"
+            tools:text="24hr" />
+
+    </LinearLayout>
+
+    <!-- Custom Time Button (only visible when ready) -->
+    <ImageButton
+        android:id="@+id/btn_custom_time"
+        android:layout_width="36dp"
+        android:layout_height="36dp"
+        android:src="@drawable/ic_clock"
+        android:background="@drawable/button_icon"
+        android:layout_marginEnd="8dp"
+        android:visibility="gone"
+        app:tint="@color/text_secondary"
+        tools:visibility="visible"
+        android:contentDescription="Custom time collect" />
+
+    <!-- Action Button (Collect or Reset with countdown) -->
+    <Button
+        android:id="@+id/btn_action"
+        android:layout_width="wrap_content"
+        android:layout_height="36dp"
+        android:minWidth="100dp"
+        android:background="@drawable/button_ready"
+        android:textColor="#FFFFFF"
+        android:textSize="13sp"
+        android:textAllCaps="false"
+        android:paddingHorizontal="12dp"
+        android:includeFontPadding="false"
+        tools:text="✓ Collect" />
+
+</LinearLayout>

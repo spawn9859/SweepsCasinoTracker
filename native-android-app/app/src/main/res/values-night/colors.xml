@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- DARK MODE COLORS (values-night) -->
+    
+    <!-- Core Palette -->
+    <color name="background_main">#09090b</color> <!-- Zinc 950 -->
+    <color name="background_panel">#18181b</color> <!-- Zinc 900 -->
+    
+    <!-- Text Colors -->
+    <color name="text_primary">#fafafa</color> <!-- Zinc 50 -->
+    <color name="text_secondary">#a1a1aa</color> <!-- Zinc 400 -->
+    <color name="text_muted">#71717a</color> <!-- Zinc 500 -->
+    
+    <!-- Glass/Card Colors -->
+    <color name="card_bg">#F218181b</color>
+    <color name="card_bg_transparent">#26FFFFFF</color>
+    <color name="card_border">#40FFFFFF</color>
+    <color name="card_glow">#403b82f6</color>
+    
+    <!-- Button Colors -->
+    <color name="button_reset">#27272a</color>
+    <color name="button_reset_pressed">#3f3f46</color>
+    
+    <!-- Gradients -->
+    <color name="gradient_start">#0f172a</color>
+    <color name="gradient_end">#09090b</color>
+</resources>
